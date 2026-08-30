@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <h3>⚡ Task Cards</h3>
+      <span class="task-count" id="taskCount">0 tasks</span>
+    </header>
+
+    <div class="form-card">
+      <input type="text" id="taskInput" placeholder="Task title..." autocomplete="off" />
+      <textarea id="descInput" placeholder="Note details (optional)..."></textarea>
+      
+      <div class="form-row">
+        <select id="priorityInput" class="priority-select">
+          <option value="high">🔴 High</option>
+          <option value="medium" selected>🟡 Medium</option>
+          <option value="low">🟢 Low</option>
+        </select>
+        <button id="addBtn">+ Add Task</button>
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <span>Filter view:</span>
+      <select id="filterPriority">
+        <option value="all">All Priorities</option>
+        <option value="high">🔴 High Only</option>
+        <option value="medium">🟡 Medium Only</option>
+        <option value="low">🟢 Low Only</option>
+      </select>
+    </div>
+
+    <div id="cardContainer" class="card-grid"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Card To-Do List [AD version]",
+  "version": "1.0",
+  "description": "A lightweight popup extension to manage to-do tasks in card format.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
